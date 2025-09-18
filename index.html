@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <title>guessnumber</title>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🎮 Guess the Number Game</h1>
+    <p><b><i>Select Level:</i></b></p>
+    <div class="buttons">
+      <button onclick="setLevel('easy')">Easy (1-10)</button>
+      <button onclick="setLevel('medium')">Medium (1-50)</button>
+      <button onclick="setLevel('hard')">Hard (1-100)</button>
+    </div>
+
+    <p id="rangeText">Choose a level to start!</p>
+    <input type="number" id="guess" placeholder="Enter your guess" disabled>
+    <button onclick="checkGuess()" id="guessBtn" disabled>Guess</button>
+
+    <p id="message"></p>
+    <p id="attempts"></p>
+  </div>
+
+  <script src="./node.js"></script>
+</body>
+
+</html>
